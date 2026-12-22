@@ -14,9 +14,6 @@ function SlideShow({ titel, movies }) {
     <div>
       <h2 className={styles.titel}>{titel}</h2>
       <div className={styles.Row}>
-       
-      
-
         <Swiper
           modules={[Navigation]}
           navigation
@@ -29,8 +26,7 @@ function SlideShow({ titel, movies }) {
             </SwiperSlide>
           ))}
         </Swiper>
- 
-     </div>
+      </div>
     </div>
   );
 }
